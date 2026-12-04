@@ -1,6 +1,18 @@
 # def functionName(list of parameters):
 #     function body here
 
+def sayHello(name):
+    print("Hello", name)
+
+def sayCheese():
+    print("Cheeeeeeeese!")
+
+def gimmieFive():
+    return 5
+
+def printFive():
+    print("5")
+
 def max(num1, num2):
     if num1 > num2:
         result = num1
@@ -17,14 +29,23 @@ def sum(i1, i2):
     return result
 
 def main():
-    print("Sum from 1 to 10 is", sum(1,10))
-    print("Sum from 20 to 37 is", sum(20,37))
-    print("Sum from 35 to 49 is", sum(35,49))
 
-    larger = max(3,4)
+    print(5 * gimmieFive())
+    print(5 * printFive())
 
-    print(larger)
-    print(max(3,4))
+    # name = input("What is your name? ")
+    # sayHello(name)
+    # sayCheese()
+    # print("Here's 5...", gimmieFive())
+    #
+    # print("Sum from 1 to 10 is", sum(1,10))
+    # print("Sum from 20 to 37 is", sum(20,37))
+    # print("Sum from 35 to 49 is", sum(35,49))
+    #
+    # larger = max(3,4)
+    #
+    # print(larger)
+    # print(max(3,4))
 
     #z = sum(0,100)
     # z = z + 10

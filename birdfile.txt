@@ -1,0 +1,5 @@
+Pigeon | 1
+Crow | 12
+Turkey | 4
+Ostrich | 5
+Chicken | 12
